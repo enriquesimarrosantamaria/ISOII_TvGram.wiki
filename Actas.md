@@ -12,3 +12,18 @@ Acta 4:
 
 Acta 5:
    https://drive.google.com/file/d/0B3mvqMv3fYp_MXVta1l3Q1l0dVk/view?usp=sharing
+
+Acta 6: 
+   https://drive.google.com/file/d/0B3mvqMv3fYp_WlktVkpvWUNzdTg/view?usp=sharing
+
+Acta 7:
+   https://drive.google.com/file/d/0B3mvqMv3fYp_d2lvdVlSYWhVRUk/view?usp=sharing
+
+Acta 8: 
+   https://drive.google.com/file/d/0B3mvqMv3fYp_VGVjRGNCRmRJMm8/view?usp=sharing
+
+Acta 9:
+   https://drive.google.com/file/d/0B3mvqMv3fYp_QnVJZnNhYk1JSjA/view?usp=sharing
+
+Acta 10:
+   https://drive.google.com/file/d/0B3mvqMv3fYp_RjZwa0dmenY0b0E/view?usp=sharing
